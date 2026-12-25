@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a793e40ccd9b0ce458f0dd4e697fe4f0, type: 3}
+  m_Name: 006 - Cacbon (C)
+  m_EditorClassIdentifier: Assembly-CSharp::ElementData
+  englishName: Carbon
+  vietnameseName: Cacbon
+  isColorless: 0
+  isSolid: 1
+  isGas: 0
+  isTransparent: 0
+  molarMass: 12
+  color: {r: 0.105882354, g: 0.105882354, b: 0.105882354, a: 1}
+  atomicNumber: 6
+  symbol: C
+  molecularFormula: 
+  formationReaction: "Nhi\u1EC7t ph\xE2n v\u1EADt li\u1EC7u h\u1EEFu c\u01A1 y\u1EBFm kh\xED ho\u1EB7c khai th\xE1c than ch\xEC t\u1EF1 nhi\xEAn"

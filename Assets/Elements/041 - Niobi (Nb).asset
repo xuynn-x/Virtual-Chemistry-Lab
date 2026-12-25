@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a793e40ccd9b0ce458f0dd4e697fe4f0, type: 3}
+  m_Name: 041 - Niobi (Nb)
+  m_EditorClassIdentifier: Assembly-CSharp::ElementData
+  englishName: Niobium
+  vietnameseName: Niobi
+  isColorless: 0
+  isSolid: 1
+  isGas: 0
+  molarMass: 93
+  color: {r: 0.654902, g: 0.67058825, b: 0.6901961, a: 1}
+  atomicNumber: 41
+  symbol: Nb
+  molecularFormula: 
+  formationReaction: "Nb2O5 + 5Ca \u2192 2Nb + 5CaO"

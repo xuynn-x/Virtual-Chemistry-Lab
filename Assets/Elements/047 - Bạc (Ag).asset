@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a793e40ccd9b0ce458f0dd4e697fe4f0, type: 3}
+  m_Name: "047 - B\u1EA1c (Ag)"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementData
+  englishName: Silver
+  vietnameseName: "B\u1EA1c"
+  isColorless: 0
+  isSolid: 1
+  isGas: 0
+  isTransparent: 0
+  molarMass: 108
+  color: {r: 0.7529412, g: 0.7529412, b: 0.7529412, a: 1}
+  atomicNumber: 47
+  symbol: Ag
+  molecularFormula: 
+  formationReaction: "2AgNO3 + Cu \u2192 Cu(NO3)2 + 2Ag (ho\u1EB7c tinh luy\u1EC7n qu\u1EB7ng b\u1EA1c)"

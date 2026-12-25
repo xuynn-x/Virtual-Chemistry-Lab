@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a793e40ccd9b0ce458f0dd4e697fe4f0, type: 3}
+  m_Name: 072 - Hafni (Hf)
+  m_EditorClassIdentifier: Assembly-CSharp::ElementData
+  englishName: Hafnium
+  vietnameseName: Hafni
+  isColorless: 0
+  isSolid: 1
+  isGas: 0
+  isTransparent: 0
+  molarMass: 178.5
+  color: {r: 0.6627451, g: 0.6784314, b: 0.69803923, a: 1}
+  atomicNumber: 72
+  symbol: Hf
+  molecularFormula: 
+  formationReaction: "HfCl4 + 2Mg \u2192 Hf + 2MgCl2"

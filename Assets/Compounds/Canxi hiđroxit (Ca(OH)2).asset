@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e0735d298f7e6341aeeee6a1a77a3a5, type: 3}
+  m_Name: "Canxi hi\u0111roxit (Ca(OH)2)"
+  m_EditorClassIdentifier: Assembly-CSharp::CompoundData
+  englishName: Calcium hydroxide
+  vietnameseName: "Canxi hi\u0111roxit"
+  isColorless: 0
+  isSolid: 1
+  isGas: 0
+  isTransparent: 0
+  molarMass: 74
+  color: {r: 0.98039216, g: 0.98039216, b: 0.96862745, a: 1}
+  formula: Ca(OH)2
+  description: "V\xF4i t\xF4i / n\u01B0\u1EDBc v\xF4i"
+  composedOf:
+  - substance: {fileID: 11400000, guid: 74f5fe67d9e1715499896e92b23b3a44, type: 2}
+    count: 1
+  - substance: {fileID: 11400000, guid: 603a76d843b34f640bd1ce8257ad046c, type: 2}
+    count: 2
+  - substance: {fileID: 11400000, guid: 1f5543a2ed9baa44492bbbd578d5812d, type: 2}
+    count: 2
